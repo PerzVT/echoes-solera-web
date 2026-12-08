@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "moonflower-charm",
+    "name": "Moonflower charm",
+    "tieIn": "The Scent of the Moonflower",
+    "category": "Accessories",
+    "priceCents": 2200,
+    "variants": [
+      "Lilac"
+    ],
+    "description": "A carved green disc, lilac tassel and brass clasp for a book bag.",
+    "image": "/media/store/square/moonflower-charm.webp",
+    "gallery": [
+      {
+        "label": "Carving, tassel and clasp",
+        "src": "/media/store/square/moonflower-charm-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "moonflower-art-print",
+    "name": "Moonflower art print",
+    "tieIn": "The Scent of the Moonflower",
+    "category": "Prints",
+    "priceCents": 2600,
+    "variants": [
+      "Palace garden"
+    ],
+    "description": "A print of the palace garden from The Scent of the Moonflower.",
+    "image": "/media/store/square/moonflower-art-print.webp",
+    "gallery": [
+      {
+        "label": "Paper detail",
+        "src": "/media/store/square/moonflower-art-print-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "moonflower-embroidered-wide-leg-jeans",
+    "name": "Moonflower embroidered wide-leg jeans",
+    "tieIn": "The Scent of the Moonflower",
+    "category": "Apparel",
+    "priceCents": 7800,
+    "variants": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "description": "Dark wide-leg denim with pale floral embroidery down the leg.",
+    "image": "/media/store/square/moonflower-embroidered-wide-leg-jeans.webp",
+    "gallery": [
+      {
+        "label": "Back",
+        "src": "/media/store/square/moonflower-embroidered-wide-leg-jeans-2.webp"
+      },
+      {
+        "label": "Embroidery detail",
+        "src": "/media/store/square/moonflower-embroidered-wide-leg-jeans-3.webp"
+      }
+    ]
+  },
+  {
+    "slug": "tide-hall-blind-box",
+    "name": "Tide Hall blind box",
+    "tieIn": "Tidebell Cove",
+    "category": "Collectibles",
+    "priceCents": 1800,
+    "variants": [
+      "One edition"
+    ],
+    "description": "One mystery duck figure from Tidebell Cove.",
+    "image": "/media/store/square/tide-hall-blind-box.webp",
+    "gallery": [
+      {
+        "label": "Product details",
+        "src": "/media/store/square/tide-hall-blind-box-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "tidebell-backpack",
+    "name": "Tidebell duck backpack",
+    "tieIn": "Tidebell Cove",
+    "category": "Collectibles",
+    "priceCents": 4800,
+    "variants": [
+      "One edition"
+    ],
+    "description": "A fleece duck backpack from Tidebell Cove.",
+    "image": "/media/store/square/tidebell-backpack.webp",
+    "gallery": [
+      {
+        "label": "Product details",
+        "src": "/media/store/square/tidebell-backpack-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "lamplit-cove-pocket-tee",
+    "name": "Lamplit Cove pocket tee",
+    "tieIn": "Tidebell Cove",
+    "category": "Apparel",
+    "priceCents": 3200,
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "description": "A sage tee with FOMO the duck tucked in the pocket.",
+    "image": "/media/store/square/lamplit-cove-pocket-tee.webp",
+    "gallery": [
+      {
+        "label": "Product details",
+        "src": "/media/store/square/lamplit-cove-pocket-tee-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "wizard-capsule",
+    "name": "FOMO wizard capsule set",
+    "tieIn": "Tidebell Cove",
+    "category": "Collectibles",
+    "priceCents": 1400,
+    "variants": [
+      "One edition"
+    ],
+    "description": "A capsule toy of FOMO the duck.",
+    "image": "/media/store/square/wizard-capsule.webp",
+    "gallery": [
+      {
+        "label": "Product details",
+        "src": "/media/store/square/wizard-capsule-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "nine-camp-shirt",
+    "name": "Nine embroidered camp shirt",
+    "tieIn": "Echoes of Solera",
+    "category": "Apparel",
+    "priceCents": 5800,
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "description": "A dark camp shirt with embroidery across the back.",
+    "image": "/media/store/square/nine-camp-shirt.webp",
+    "gallery": [
+      {
+        "label": "Back",
+        "src": "/media/store/square/nine-camp-shirt-2.webp"
+      },
+      {
+        "label": "Embroidery detail",
+        "src": "/media/store/square/nine-camp-shirt-3.webp"
+      }
+    ]
+  },
+  {
+    "slug": "fomo-shaped-knit-scarf",
+    "name": "FOMO shaped knit scarf",
+    "tieIn": "Tidebell Cove",
+    "category": "Accessories",
+    "priceCents": 3400,
+    "variants": [
+      "One size"
+    ],
+    "description": "A golden knit scarf with FOMO the duck at one end and a pocket at the other.",
+    "image": "/media/store/square/fomo-shaped-knit-scarf.webp",
+    "gallery": [
+      {
+        "label": "Worn reverse",
+        "src": "/media/store/square/fomo-shaped-knit-scarf-2.webp"
+      },
+      {
+        "label": "Knit detail",
+        "src": "/media/store/square/fomo-shaped-knit-scarf-3.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yukiha-heavyweight-sweater",
+    "name": "Yukiha embroidered heavyweight sweater",
+    "tieIn": "Nine Lives Offscript",
+    "category": "Apparel",
+    "priceCents": 6800,
+    "variants": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "description": "A charcoal heavyweight sweater with a crescent at the chest.",
+    "image": "/media/store/square/yukiha-heavyweight-sweater.webp",
+    "gallery": [
+      {
+        "label": "Back",
+        "src": "/media/store/square/yukiha-heavyweight-sweater-2.webp"
+      },
+      {
+        "label": "Embroidery detail",
+        "src": "/media/store/square/yukiha-heavyweight-sweater-3.webp"
+      }
+    ]
+  }
+]
